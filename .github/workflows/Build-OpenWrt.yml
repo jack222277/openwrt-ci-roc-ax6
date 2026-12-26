@@ -318,7 +318,7 @@ jobs:
         cd "$OPENWRT_PATH"/bin/targets/*/*
         cp "$OPENWRT_PATH/.config" "$ARTIFACT_PREFIX.config"
         mv config.buildinfo "$ARTIFACT_PREFIX.config.buildinfo"
-        mv "$MANIFEST_FILE" "$ARTIFACT_PREFIX.manifest"
+        mv *.manifest "$ARTIFACT_PREFIX.manifest"
         case "$PACKAGE_EXTENSION" in
           apk | ipk) ;;
           *)
